@@ -1,4 +1,4 @@
-# 🛒 Backend - Entrega 1 (Products & Carts API)
+# 🛒 Backend - Entrega 1 
 
 Servidor backend desarrollado con **Node.js** y **Express** que permite gestionar productos y carritos de compra mediante una API REST, con persistencia en archivos JSON.
 
